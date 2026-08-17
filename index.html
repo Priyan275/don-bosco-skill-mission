@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Don Bosco Skill Mission — Skilling India</title>
+<meta name="description" content="Don Bosco Skill Mission (DBSM) — a 75,000 sq. ft. Centre of Excellence in Bengaluru for skill training, research and innovation, run by Don Bosco Tech Society.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">
+    <svg viewBox="0 0 60 60" width="52" height="52">
+      <circle cx="30" cy="16" r="9" class="loader-ring loader-ring--a"/>
+      <circle cx="20" cy="36" r="9" class="loader-ring loader-ring--b"/>
+      <circle cx="40" cy="36" r="9" class="loader-ring loader-ring--c"/>
+    </svg>
+  </div>
+  <p class="loader-text">DON BOSCO SKILL MISSION</p>
+</div>
+
+<!-- ================= SKIP LINK ================= -->
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#home" class="brand">
+      <img src="assets/logo.jpg" alt="Don Bosco Tech — Skilling India logo" class="brand-logo">
+      <span class="brand-text">
+        <strong>Don Bosco</strong>
+        <em>Skill Mission</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" class="nav-link" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#objectives" class="nav-link" data-section="objectives">Objectives</a>
+      <a href="#facilities" class="nav-link" data-section="facilities">Facilities</a>
+      <a href="#excellence" class="nav-link" data-section="excellence">Centre of Excellence</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <a href="#about" class="btn btn-primary nav-cta">
+      <span>Explore DBSM</span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#home" class="mobile-link" data-section="home">Home</a>
+    <a href="#about" class="mobile-link" data-section="about">About</a>
+    <a href="#objectives" class="mobile-link" data-section="objectives">Objectives</a>
+    <a href="#facilities" class="mobile-link" data-section="facilities">Facilities</a>
+    <a href="#excellence" class="mobile-link" data-section="excellence">Centre of Excellence</a>
+    <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+    <a href="#about" class="btn btn-primary mobile-cta">Explore DBSM</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="hero-bg" id="heroBg" style="background-image:url('assets/hero-gate.jpg')"></div>
+    <div class="hero-scrim"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-blobs" aria-hidden="true">
+      <span class="hero-blob hero-blob--1"></span>
+      <span class="hero-blob hero-blob--2"></span>
+      <span class="hero-blob hero-blob--3"></span>
+    </div>
+
+    <div class="floaters" aria-hidden="true">
+      <span class="floater floater-1"></span>
+      <span class="floater floater-2"></span>
+    </div>
+
+    <div class="hero-content" id="heroContent">
+      <p class="hero-badge hero-animate" style="--delay:.35s">
+        <span class="hero-badge-dot"></span>
+        DON BOSCO TECH SOCIETY &middot; BENGALURU
+      </p>
+      <h1 class="hero-title">
+        <span class="hero-title-don hero-animate" style="--delay:.5s">Don Bosco</span>
+        <span class="hero-title-skill hero-animate hero-animate--scale" style="--delay:.72s">
+          <span class="grad-text--hero">Skill Mission</span>
+        </span>
+      </h1>
+      <p class="hero-subtitle hero-animate" style="--delay:.95s">
+        Empowering Skills. Creating Opportunities. Building Futures.
+      </p>
+      <p class="hero-intro hero-animate" style="--delay:1.15s">
+        A 75,000&nbsp;sq.&nbsp;ft. Centre of Excellence in Bengaluru — with state-of-the-art labs,
+        an auditorium, training halls and residential facilities — set up by Don Bosco Tech
+        to take India's skilling mission forward.
+      </p>
+      <div class="hero-actions hero-animate" style="--delay:1.35s">
+        <a href="#about" class="btn btn-primary btn-shine">
+          <span>Explore DBSM</span>
+        </a>
+        <a href="#objectives" class="btn btn-ghost">
+          <span>Learn More</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span class="scroll-cue-label">Scroll</span>
+      <span class="scroll-cue-track" aria-hidden="true"></span>
+      <span class="scroll-cue-arrow" aria-hidden="true">↓</span>
+    </div>
+  </section>
+
+  <!-- trade marquee strip -->
+  <div class="marquee" aria-label="Skill training trades offered at DBSM">
+    <div class="marquee-track">
+      <span>Electrical</span><span class="dot">&bull;</span>
+      <span>Beauty &amp; Wellness</span><span class="dot">&bull;</span>
+      <span>Facility Management</span><span class="dot">&bull;</span>
+      <span>Plumbing</span><span class="dot">&bull;</span>
+      <span>Industrial Air Conditioning</span><span class="dot">&bull;</span>
+      <span>Home AC / Refrigeration</span><span class="dot">&bull;</span>
+      <span>Retail</span><span class="dot">&bull;</span>
+      <span>BPO</span><span class="dot">&bull;</span>
+      <span>Hospitality, F&amp;B &amp; Housekeeping</span><span class="dot">&bull;</span>
+      <!-- duplicate for seamless loop -->
+      <span>Electrical</span><span class="dot">&bull;</span>
+      <span>Beauty &amp; Wellness</span><span class="dot">&bull;</span>
+      <span>Facility Management</span><span class="dot">&bull;</span>
+      <span>Plumbing</span><span class="dot">&bull;</span>
+      <span>Industrial Air Conditioning</span><span class="dot">&bull;</span>
+      <span>Home AC / Refrigeration</span><span class="dot">&bull;</span>
+      <span>Retail</span><span class="dot">&bull;</span>
+      <span>BPO</span><span class="dot">&bull;</span>
+      <span>Hospitality, F&amp;B &amp; Housekeeping</span><span class="dot">&bull;</span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="section-glow section-glow--blue" aria-hidden="true"></div>
+    <div class="container about-grid">
+
+      <div class="about-media reveal" data-reveal>
+        <div class="about-media-frame tilt">
+          <img src="assets/about-group.jpg" alt="Don Bosco Skill Mission trainees and staff gathered outside the DBSM campus building in Bengaluru" loading="lazy">
+        </div>
+        <div class="about-media-card glass">
+          <span class="about-media-card-num">75,000</span>
+          <span class="about-media-card-label">sq. ft. campus in Bengaluru</span>
+        </div>
+        <div class="blob blob-about" aria-hidden="true"></div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> ABOUT DBSM</p>
+        <h2 class="section-title reveal" data-reveal>Empowering the Next Generation</h2>
+        <p class="about-lead reveal" data-reveal>The research &amp; development centre of Don Bosco Tech — built for industry-ready skilling at scale.</p>
+        <p class="about-text reveal" data-reveal>
+          Don Bosco Skill Mission (DBSM) is the first master skill-training facility set up by
+          Don Bosco Tech (DB&nbsp;Tech) — a non-profit society headquartered in New Delhi, working
+          across India in skill development. DBSM is a training centre with a difference: a
+          platform for learning, research and innovation in the skill-development sector.
+        </p>
+        <p class="about-text reveal" data-reveal>
+          Spread across 75,000&nbsp;sq.&nbsp;ft. in Bengaluru, the campus houses Centres of
+          Excellence, fully-equipped labs, an auditorium, training halls, conference rooms, offices,
+          and residential &amp; dining facilities — hosting conferences, workshops and placement
+          drives in service of "Skilling India."
+        </p>
+
+        <ul class="about-points reveal" data-reveal>
+          <li><span class="point-check">&#10003;</span> Industry-aligned, hands-on skill training</li>
+          <li><span class="point-check">&#10003;</span> Placement &amp; post-placement support</li>
+          <li><span class="point-check">&#10003;</span> Trainer capacity-building programs</li>
+          <li><span class="point-check">&#10003;</span> Standardised curricula &amp; digital content</li>
+        </ul>
+
+        <div class="about-highlights reveal" data-reveal>
+          <div class="about-highlight-card glass tilt">
+            <span class="about-highlight-num">75,000+</span>
+            <span class="about-highlight-label">Sq. Ft. Campus</span>
+          </div>
+          <div class="about-highlight-card glass tilt">
+            <span class="about-highlight-num">State-of-the-Art</span>
+            <span class="about-highlight-label">Training Facilities</span>
+          </div>
+          <div class="about-highlight-card glass tilt">
+            <span class="about-highlight-num">Industry-Focused</span>
+            <span class="about-highlight-label">Skill Development</span>
+          </div>
+        </div>
+
+        <div class="stats reveal" data-reveal>
+          <div class="stat">
+            <span class="stat-num" data-count="75000" data-suffix="+">0</span>
+            <span class="stat-label">Sq. Ft. Campus</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="9" data-suffix="">0</span>
+            <span class="stat-label">Centres of Excellence</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="20" data-suffix="+">0</span>
+            <span class="stat-label">Years of DB Tech Legacy</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="1000" data-suffix="+">0</span>
+            <span class="stat-label">Trainees Skilled</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= OBJECTIVES ================= -->
+  <section class="objectives" id="objectives">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-light reveal" data-reveal><span class="eyebrow-dot"></span> WHAT DRIVES US</p>
+        <h2 class="section-title section-title--light reveal" data-reveal>Our Objectives</h2>
+        <p class="section-sub reveal" data-reveal>Six commitments that guide every programme run at DBSM.</p>
+      </div>
+
+      <div class="obj-grid">
+        <article class="obj-card tilt reveal" data-reveal>
+          <div class="obj-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Skill Development</h3>
+          <p>Promote research, training, innovation and professional development across the skill-development sector.</p>
+        </article>
+
+        <article class="obj-card tilt reveal" data-reveal>
+          <div class="obj-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5a1 1 0 0 1 1-1h9l6 6v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 4v5a1 1 0 0 0 1 1h5M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Trainer Capacity-Building</h3>
+          <p>Build trainers' technical &amp; domain knowledge, facilitation skills, classroom delivery and management.</p>
+        </article>
+
+        <article class="obj-card tilt reveal" data-reveal>
+          <div class="obj-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M6 21V10l6-4 6 4v11M10 21v-6h4v6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Employment Readiness</h3>
+          <p>Facilitate and hand-hold trainees toward placement, with structured post-placement support.</p>
+        </article>
+
+        <article class="obj-card tilt reveal" data-reveal>
+          <div class="obj-icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 13l3-3 2.5 2.5L17 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Digital Learning</h3>
+          <p>Develop standardised curricula, digital content and virtual classrooms for wider reach.</p>
+        </article>
+
+        <article class="obj-card tilt reveal" data-reveal>
+          <div class="obj-icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M2.6 20c.7-3.4 3.3-5.4 6.4-5.4S15 16.6 15.6 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="17.5" cy="9" r="2.4" stroke="currentColor" stroke-width="1.6"/><path d="M15.7 20c.4-2.4 2-4 4.3-4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Industry &amp; Community</h3>
+          <p>Collaborate with national &amp; international institutions to widen DB Tech's reach and impact.</p>
+        </article>
+
+        <article class="obj-card tilt reveal" data-reveal>
+          <div class="obj-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Conferences &amp; Exchange</h3>
+          <p>Organise conferences, seminars, lectures, public debates and exhibitions on skill development.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FACILITIES ================= -->
+  <section class="facilities" id="facilities">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> ON CAMPUS</p>
+        <h2 class="section-title reveal" data-reveal>Facilities built for real training</h2>
+        <p class="section-sub reveal" data-reveal>Every space on the DBSM campus is designed for hands-on, industry-ready learning.</p>
+      </div>
+
+      <div class="fac-grid">
+        <article class="fac-card fac-card--large tilt reveal" data-reveal style="background-image:url('assets/auditorium.jpg')">
+          <div class="fac-overlay"></div>
+          <div class="fac-body">
+            <span class="fac-tag">Signature Space</span>
+            <h3>Auditorium</h3>
+            <p>A state-of-the-art auditorium hosting inaugurations, conferences and award functions.</p>
+            <span class="fac-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+
+        <article class="fac-card tilt reveal" data-reveal style="background-image:url('assets/hospitality-training.jpg')">
+          <div class="fac-overlay"></div>
+          <div class="fac-body">
+            <h3>Training Halls</h3>
+            <p>Practical, simulation-style training halls for hospitality, F&amp;B and guest service.</p>
+            <span class="fac-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+
+        <article class="fac-card tilt reveal" data-reveal style="background-image:url('assets/electrical-training.jpg')">
+          <div class="fac-overlay"></div>
+          <div class="fac-body">
+            <h3>Modern Labs</h3>
+            <p>Live, industrial-grade equipment for electrical, AC/refrigeration &amp; technical trades.</p>
+            <span class="fac-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+
+        <article class="fac-card tilt reveal" data-reveal style="background-image:url('assets/campus-activity.jpg')">
+          <div class="fac-overlay"></div>
+          <div class="fac-body">
+            <h3>Learning Spaces</h3>
+            <p>Outdoor grounds, open campus areas and collaborative spaces across the 75,000 sq. ft. campus.</p>
+            <span class="fac-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+
+        <article class="fac-card tilt reveal" data-reveal style="background-image:url('assets/inauguration-2.jpg')">
+          <div class="fac-overlay"></div>
+          <div class="fac-body">
+            <h3>Technology Infrastructure</h3>
+            <p>Meeting halls, conference rooms and digital infrastructure supporting programme delivery.</p>
+            <span class="fac-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+
+        <article class="fac-card tilt reveal" data-reveal style="background-image:url('assets/about-group.jpg')">
+          <div class="fac-overlay"></div>
+          <div class="fac-body">
+            <h3>Residential Facilities</h3>
+            <p>Residential &amp; dining facilities for trainees, staff and visiting dignitaries on campus.</p>
+            <span class="fac-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE / GALLERY ================= -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> LIFE AT DBSM</p>
+        <h2 class="section-title reveal" data-reveal>Experience DBSM</h2>
+        <p class="section-sub reveal" data-reveal>Moments from training halls, inaugurations and the campus grounds.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery-item gallery-item--tall reveal" data-reveal>
+          <img src="assets/inauguration-1.jpg" alt="Inauguration programme on stage at the DBSM auditorium with trainees and dignitaries" loading="lazy">
+          <figcaption><span>Inauguration Programme</span><small>DBSM Auditorium, Bengaluru</small></figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/inauguration-2.jpg" alt="Guest Service Associate batch inauguration with trainees in uniform on stage" loading="lazy">
+          <figcaption><span>Guest Service Associate</span><small>Food &amp; Beverage Service Batch</small></figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/electrical-training.jpg" alt="Trainees in safety helmets and vests during an electrical training session" loading="lazy">
+          <figcaption><span>Electrical Trade</span><small>Hands-on industrial training</small></figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/campus-activity.jpg" alt="Trainees and staff taking part in an outdoor activity on the DBSM campus grounds" loading="lazy">
+          <figcaption><span>Campus Life</span><small>Outdoor activities &amp; engagement</small></figcaption>
+        </figure>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/hospitality-training.jpg" alt="Trainer briefing hospitality trainees around a set dining table" loading="lazy">
+          <figcaption><span>Hospitality Training</span><small>F&amp;B service simulation</small></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CENTRE OF EXCELLENCE ================= -->
+  <section class="excellence" id="excellence">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="section-glow section-glow--violet" aria-hidden="true"></div>
+    <div class="excellence-orbs" aria-hidden="true">
+      <span class="excellence-orb excellence-orb--1"></span>
+      <span class="excellence-orb excellence-orb--2"></span>
+      <span class="excellence-orb excellence-orb--3"></span>
+    </div>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-light reveal" data-reveal><span class="eyebrow-dot"></span> FLAGSHIP PROGRAMME</p>
+        <h2 class="section-title section-title--light reveal" data-reveal>Centre of Excellence</h2>
+        <p class="section-sub section-sub--light reveal" data-reveal>Nine industry-aligned trades, trained on live equipment with certified trainers.</p>
+      </div>
+
+      <div class="excellence-panel reveal" data-reveal>
+        <div class="excellence-media tilt">
+          <img src="assets/electrical-training.jpg" alt="Trainees in safety gear working on live electrical panel equipment" loading="lazy">
+          <div class="excellence-media-glow"></div>
+        </div>
+        <div class="excellence-copy">
+          <h3>Trained on live, industry-grade equipment</h3>
+          <p>Each Centre of Excellence pairs certified trainers with real-world tools — from electrical
+          panels to guest-service floors — so trainees graduate ready for the job floor, not just the classroom.</p>
+          <a href="#contact" class="btn btn-primary">
+            <span>Explore Programmes</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="coe-grid">
+        <div class="coe-card tilt reveal" data-reveal><span>Electrical</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Beauty &amp; Wellness</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Facility Management</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Plumbing</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Industrial Air Conditioning</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Home AC / Refrigeration</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Retail</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>BPO</span></div>
+        <div class="coe-card tilt reveal" data-reveal><span>Hospitality, F&amp;B &amp; Housekeeping</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY DBSM ================= -->
+  <section class="why-dbsm" id="why-dbsm">
+    <div class="section-glow section-glow--blue" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> THE DBSM ADVANTAGE</p>
+        <h2 class="section-title reveal" data-reveal>Why Choose DBSM?</h2>
+        <p class="section-sub reveal" data-reveal>Industry-aligned training, modern infrastructure and a legacy of skilling excellence.</p>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card tilt reveal reveal--left" data-reveal>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Industry-Aligned Training</h3>
+          <p>Curricula designed with industry partners so every programme maps directly to real job requirements.</p>
+        </article>
+
+        <article class="why-card tilt reveal" data-reveal>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M2.6 20c.7-3.4 3.3-5.4 6.4-5.4S15 16.6 15.6 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M17 8.5a3 3 0 1 1 0 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Experienced Trainers</h3>
+          <p>Certified trainers with deep domain expertise and proven classroom delivery skills.</p>
+        </article>
+
+        <article class="why-card tilt reveal reveal--right" data-reveal>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M6 21V10l6-4 6 4v11M10 21v-6h4v6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Modern Infrastructure</h3>
+          <p>75,000 sq. ft. campus with state-of-the-art labs, auditorium and residential facilities.</p>
+        </article>
+
+        <article class="why-card tilt reveal reveal--left" data-reveal>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M14.5 3.5l5 5-11 11H3.5v-5l11-11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.5 5.5l5 5" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Hands-On Learning</h3>
+          <p>Train on live, industry-grade equipment — from electrical panels to guest-service floors.</p>
+        </article>
+
+        <article class="why-card tilt reveal" data-reveal>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5a1 1 0 0 1 1-1h9l6 6v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 4v5a1 1 0 0 0 1 1h5M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Career Opportunities</h3>
+          <p>Structured placement support and post-placement hand-holding for every trainee.</p>
+        </article>
+
+        <article class="why-card tilt reveal reveal--right" data-reveal>
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 13l3-3 2.5 2.5L17 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Technology-Driven Education</h3>
+          <p>Digital content, virtual classrooms and standardised curricula for wider reach.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="floaters floaters--cta" aria-hidden="true">
+      <span class="floater floater-1"></span>
+      <span class="floater floater-2"></span>
+      <span class="floater floater-3"></span>
+    </div>
+    <div class="container cta-inner reveal" data-reveal>
+      <h2>Build Your Skills.<br><span class="grad-text">Shape Your Future.</span></h2>
+      <a href="#contact" class="btn btn-primary btn-lg">
+        <span>Explore DBSM</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="contact-glow contact-glow--1" aria-hidden="true"></div>
+    <div class="contact-glow contact-glow--2" aria-hidden="true"></div>
+    <div class="container contact-inner">
+      <div class="contact-copy reveal" data-reveal>
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> GET IN TOUCH</p>
+        <h2 class="section-title section-title--light">Don Bosco Skill Mission</h2>
+        <p class="contact-location">Bengaluru, Karnataka</p>
+        <p class="contact-desc">Reach out to learn about programmes, partnerships, campus visits and admissions at India's flagship Don Bosco skill-training centre.</p>
+        <a href="mailto:info@dbtech.in" class="btn btn-primary btn-lg btn-shine">
+          <span>Get in Touch</span>
+        </a>
+      </div>
+
+      <div class="contact-details reveal reveal--right" data-reveal>
+        <div class="contact-card glass-dark tilt">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:info@dbtech.in" class="contact-value">info@dbtech.in</a>
+          </div>
+        </div>
+
+        <div class="contact-card glass-dark tilt">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5 5L14 12l4 1.5v3a1.5 1.5 0 0 1-1.5 1.5A13 13 0 0 1 4 6.5 1.5 1.5 0 0 1 5.5 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+911124555000" class="contact-value">+91 11 2455 5000</a>
+          </div>
+        </div>
+
+        <div class="contact-card glass-dark tilt">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Address</span>
+            <p class="contact-value contact-value--text">Property No. 2127/81/2D/1, Kothanuru,<br>Bannerghatta Road, Bengaluru,<br>Karnataka - 560076</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand--footer">
+          <img src="assets/logo.jpg" alt="Don Bosco Tech logo" class="brand-logo">
+          <span class="brand-text">
+            <strong>Don Bosco</strong>
+            <em>Skill Mission</em>
+          </span>
+        </a>
+        <p>The Research &amp; Development Centre of Don Bosco Tech Society — promoting learning,
+        research and innovation in skill development, and taking "Skilling India" forward.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook" class="social"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14V9.5c0-.3.2-.5.5-.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+          <a href="#" aria-label="Instagram" class="social"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn" class="social"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 10.5v6M8 7.8v.01M12 16.5v-3.7c0-1.3.9-2.3 2.2-2.3 1.3 0 2 .9 2 2.3v3.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          <a href="#" aria-label="YouTube" class="social"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="6" width="18" height="12" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 9.8v4.4l4-2.2-4-2.2Z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#objectives">Objectives</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#excellence">Centre of Excellence</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Facilities</h4>
+        <a href="#facilities">Auditorium</a>
+        <a href="#facilities">Training Halls</a>
+        <a href="#facilities">Modern Labs</a>
+        <a href="#facilities">Residential Facilities</a>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <p>Property No. 2127/81/2D/1, Kothanuru,<br>Bannerghatta Road,<br>Bengaluru, Karnataka&nbsp;-&nbsp;560076</p>
+        <a href="mailto:info@dbtech.in">info@dbtech.in</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> Don Bosco Skill Mission. All Rights Reserved.</p>
+        <p class="footer-credit">Skilling India, one trade at a time.</p>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M12 19V6M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
